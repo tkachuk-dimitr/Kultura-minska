@@ -1,0 +1,230 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<events>
+    <event id="1">
+        <title>Рок-фестиваль «Басовишча»</title>
+        <tags>
+            <tag>Музыка</tag>
+            <tag>Фестиваль</tag>
+            <tag>Рок</tag>
+            <tag>Открытый воздух</tag>
+            <tag>Молодежный</tag>
+        </tags>
+        <date_start>2026-07-18</date_start>
+        <date_end>2026-07-19</date_end>
+        <duration>2 дня</duration>
+        <location>Рок-клуб «Граффити»</location>
+        <price>От 25 BYN</price>
+        <image>https://images.unsplash.com/photo-1459749411177-287ce31e0c26?w=800&amp;h=600&amp;fit=crop&amp;auto=format</image>
+        <short_desc>Главный рок-фестиваль Беларуси с лучшими группами страны.</short_desc>
+        <full_desc>Легендарный фестиваль белорусской рок-музыки. На сцене выступят Neuro Dubel, J:МОРС, Akute, Hair Peace Salon и другие культовые коллективы. Два дня мощного звука, драйва и настоящей рок-атмосферы.</full_desc>
+    </event>
+    
+    <event id="2">
+        <title>Выставка «Шагал и русский авангард»</title>
+        <tags>
+            <tag>Искусство</tag>
+            <tag>Выставка</tag>
+            <tag>Классика</tag>
+            <tag>Музей</tag>
+            <tag>Образование</tag>
+        </tags>
+        <date_start>2026-03-01</date_start>
+        <date_end>2026-05-31</date_end>
+        <duration>3 месяца</duration>
+        <location>Национальный художественный музей РБ</location>
+        <price>15 BYN</price>
+        <image>https://images.unsplash.com/photo-1531243269054-5ebf6f340a0f?w=800&amp;h=600&amp;fit=crop&amp;auto=format</image>
+        <short_desc>Уникальная экспозиция работ Марка Шагала и его современников.</short_desc>
+        <full_desc>Масштабная выставка, посвящённая творчеству Марка Шагала и художникам русского авангарда. Представлены живопись, графика и эскизы из собраний музеев Минска, Москвы и Санкт-Петербурга.</full_desc>
+    </event>
+
+    <event id="3">
+        <title>Джазовый вечер с Игорем Бутманом</title>
+        <tags>
+            <tag>Музыка</tag>
+            <tag>Джаз</tag>
+            <tag>Концерт</tag>
+            <tag>Классика</tag>
+            <tag>Вечерний</tag>
+        </tags>
+        <date_start>2026-04-12</date_start>
+        <date_end>2026-04-12</date_end>
+        <duration>1 вечер</duration>
+        <location>Большой театр Беларуси</location>
+        <price>От 40 BYN</price>
+        <image>https://images.unsplash.com/photo-1511192336575-5a79af67a629?w=800&amp;h=600&amp;fit=crop&amp;auto=format</image>
+        <short_desc>Концерт легендарного саксофониста и его квартета.</short_desc>
+        <full_desc>Игорь Бутман представит новую программу с каверами на классиков джаза и собственными композициями. В программе: произведения Колтрейна, Дэвиса, Гершвина и авторские работы.</full_desc>
+    </event>
+
+    <event id="4">
+        <title>Театральная премьера «Вишнёвый сад»</title>
+        <tags>
+            <tag>Театр</tag>
+            <tag>Спектакль</tag>
+            <tag>Классика</tag>
+            <tag>Драма</tag>
+            <tag>Премьера</tag>
+        </tags>
+        <date_start>2026-05-15</date_start>
+        <date_end>2026-05-15</date_end>
+        <duration>1 спектакль</duration>
+        <location>Купаловский театр</location>
+        <price>От 20 BYN</price>
+        <image>https://images.unsplash.com/photo-1503095396549-807759245b35?w=800&amp;h=600&amp;fit=crop&amp;auto=format</image>
+        <short_desc>Новая постановка пьесы Чехова от режиссёра Николая Пинигина.</short_desc>
+        <full_desc>Смелая интерпретация классической пьесы Чехова в постановке главного режиссёра Купаловского театра. Современный взгляд на вечные темы уходящей эпохи, любви и надежды.</full_desc>
+    </event>
+
+    <event id="5">
+        <title>Фестиваль уличной еды «Вуліца смаку»</title>
+        <tags>
+            <tag>Еда</tag>
+            <tag>Фестиваль</tag>
+            <tag>Семейный</tag>
+            <tag>Уличный</tag>
+            <tag>Бесплатный вход</tag>
+        </tags>
+        <date_start>2026-06-06</date_start>
+        <date_end>2026-06-07</date_end>
+        <duration>2 дня</duration>
+        <location>Верхний город</location>
+        <price>Бесплатно</price>
+        <image>https://images.unsplash.com/photo-1555244162-803794f46730?w=800&amp;h=600&amp;fit=crop&amp;auto=format</image>
+        <short_desc>Гастрономический праздник с лучшими фуд-траками города.</short_desc>
+        <full_desc>Два дня уличной еды в историческом центре Минска. Более 30 фуд-траков представляют белорусскую кухню в современной интерпретации: драники, колдуны, мачанка, а также блюда мировой кухни.</full_desc>
+    </event>
+
+    <event id="6">
+        <title>Выставка ретро-автомобилей</title>
+        <tags>
+            <tag>Выставка</tag>
+            <tag>Ретро</tag>
+            <tag>Семейный</tag>
+            <tag>Автомобили</tag>
+            <tag>Бесплатный вход</tag>
+        </tags>
+        <date_start>2026-08-20</date_start>
+        <date_end>2026-08-20</date_end>
+        <duration>1 день</duration>
+        <location>Парк Победы</location>
+        <price>Бесплатно</price>
+        <image>https://images.unsplash.com/photo-1566127444979-b3d2b654e3d7?w=800&amp;h=600&amp;fit=crop&amp;auto=format</image>
+        <short_desc>Парад ретро-автомобилей советской эпохи.</short_desc>
+        <full_desc>Ежегодный фестиваль ретро-автомобилей. Более 100 машин: от «Победы» и «Волги» до «Запорожца» и «Москвича». Владельцы расскажут истории восстановления своих питомцев.</full_desc>
+    </event>
+
+    <event id="7">
+        <title>Концерт симфонического оркестра</title>
+        <tags>
+            <tag>Музыка</tag>
+            <tag>Классика</tag>
+            <tag>Концерт</tag>
+            <tag>Оркестр</tag>
+            <tag>Вечерний</tag>
+        </tags>
+        <date_start>2026-09-25</date_start>
+        <date_end>2026-09-25</date_end>
+        <duration>1 вечер</duration>
+        <location>Филармония</location>
+        <price>От 18 BYN</price>
+        <image>https://images.unsplash.com/photo-1507838153414-b4b713384ebd?w=800&amp;h=600&amp;fit=crop&amp;auto=format</image>
+        <short_desc>Произведения Чайковского и Рахманинова в исполнении ГСО РБ.</short_desc>
+        <full_desc>Государственный симфонический оркестр Беларуси под управлением главного дирижёра представит программу из шедевров русской классики. В программе: Шестая симфония Чайковского «Патетическая».</full_desc>
+    </event>
+
+    <event id="8">
+        <title>Национальная выставка-ярмарка «Белорусская осень»</title>
+        <tags>
+            <tag>Выставка</tag>
+            <tag>Ярмарка</tag>
+            <tag>Семейный</tag>
+            <tag>Еда</tag>
+            <tag>Традиции</tag>
+        </tags>
+        <date_start>2026-09-10</date_start>
+        <date_end>2026-09-13</date_end>
+        <duration>4 дня</duration>
+        <location>Минск-Арена</location>
+        <price>5 BYN</price>
+        <image>https://images.unsplash.com/photo-1492684223066-81342ee5ff30?w=800&amp;h=600&amp;fit=crop&amp;auto=format</image>
+        <short_desc>Крупнейшая сельскохозяйственная выставка страны.</short_desc>
+        <full_desc>Традиционная осенняя ярмарка с продукцией белорусских фермеров и предприятий. Свежие овощи и фрукты, мёд, сыры, мясные деликатесы, домашняя выпечка.</full_desc>
+    </event>
+
+    <event id="9">
+        <title>Стоянка комиков Stand Up</title>
+        <tags>
+            <tag>Шоу</tag>
+            <tag>Комедия</tag>
+            <tag>Развлечения</tag>
+            <tag>18+</tag>
+            <tag>Вечерний</tag>
+        </tags>
+        <date_start>2026-10-18</date_start>
+        <date_end>2026-10-18</date_end>
+        <duration>1 вечер</duration>
+        <location>Клуб «Кино»</location>
+        <price>От 22 BYN</price>
+        <image>https://images.unsplash.com/photo-1585647347483-22b56c632a07?w=800&amp;h=600&amp;fit=crop&amp;auto=format</image>
+        <short_desc>Вечер стендапа с лучшими комиками Беларуси и России.</short_desc>
+        <full_desc>Четыре часа смеха с резидентами белорусской stand-up сцены и приглашёнными звёздами из России. Острые шутки про отношения, работу и повседневную жизнь. 18+.</full_desc>
+    </event>
+
+    <event id="10">
+        <title>Балет «Лебединое озеро»</title>
+        <tags>
+            <tag>Театр</tag>
+            <tag>Балет</tag>
+            <tag>Классика</tag>
+            <tag>Музыка</tag>
+            <tag>Семейный</tag>
+        </tags>
+        <date_start>2026-11-05</date_start>
+        <date_end>2026-11-05</date_end>
+        <duration>1 спектакль</duration>
+        <location>Большой театр</location>
+        <price>От 35 BYN</price>
+        <image>https://images.unsplash.com/photo-1518611012118-696072aa579a?w=800&amp;h=600&amp;fit=crop&amp;auto=format</image>
+        <short_desc>Легендарный балет Чайковского в постановке Большого театра.</short_desc>
+        <full_desc>Классическая постановка бессмертного балета Чайковского. Роскошные декорации, изысканные костюмы и виртуозное исполнение артистов балетной труппы.</full_desc>
+    </event>
+
+    <event id="11">
+        <title>Рождественская ярмарка</title>
+        <tags>
+            <tag>Фестиваль</tag>
+            <tag>Ярмарка</tag>
+            <tag>Семейный</tag>
+            <tag>Праздник</tag>
+            <tag>Бесплатный вход</tag>
+        </tags>
+        <date_start>2026-12-15</date_start>
+        <date_end>2026-12-31</date_end>
+        <duration>17 дней</duration>
+        <location>Площадь Независимости</location>
+        <price>Бесплатно</price>
+        <image>https://images.unsplash.com/photo-1512389142860-9c449e58a543?w=800&amp;h=600&amp;fit=crop&amp;auto=format</image>
+        <short_desc>Традиционная рождественская ярмарка с подарками и угощениями.</short_desc>
+        <full_desc>Праздничная атмосфера в центре города: деревянные домики с сувенирами ручной работы, ёлочные украшения, вязаные вещи, мёд и сладости. Горячий глинтвейн и сбитень.</full_desc>
+    </event>
+
+    <event id="12">
+        <title>Фестиваль короткометражного кино «Лiстападик»</title>
+        <tags>
+            <tag>Кино</tag>
+            <tag>Фестиваль</tag>
+            <tag>Семейный</tag>
+            <tag>Молодежный</tag>
+            <tag>Образование</tag>
+        </tags>
+        <date_start>2026-11-08</date_start>
+        <date_end>2026-11-10</date_end>
+        <duration>3 дня</duration>
+        <location>Дом кино</location>
+        <price>От 8 BYN</price>
+        <image>https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800&amp;h=600&amp;fit=crop&amp;auto=format</image>
+        <short_desc>Международный фестиваль детского и юношеского кино.</short_desc>
+        <full_desc>Три дня показов лучших короткометражных и полнометражных фильмов для детей и подростков из разных стран. Встречи с режиссёрами и актёрами, мастер-классы по кинопроизводству.</full_desc>
+    </event>
+</events>

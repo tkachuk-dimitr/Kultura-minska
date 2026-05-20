@@ -1,0 +1,54 @@
+.site-footer {
+    background: $bg-dark;
+    color: $white;
+    padding: 60px 0 30px;
+    margin-top: 80px;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+    margin-bottom: 40px;
+}
+
+.footer-col h3.footer-title { font-size: 18px; font-weight: 600; margin-bottom: 24px; }
+
+.footer-logo { @include flex-center; gap: 12px; margin-bottom: 20px; justify-content: flex-start; }
+.footer-logo-icon { font-size: 40px; }
+.footer-logo-text { font-size: 20px; font-weight: 700; }
+.footer-desc { font-size: 14px; line-height: 1.7; color: rgba(255,255,255,0.7); max-width: 300px; }
+
+.footer-contacts { list-style: none; }
+.footer-contact-item { display: flex; align-items: flex-start; gap: 12px; margin-bottom: 20px; }
+
+.footer-icon {
+    width: 20px;
+    height: 20px;
+    stroke: rgba(255,255,255,0.6);
+    flex-shrink: 0;
+    margin-top: 2px;
+}
+
+.footer-contact-label { display: block; font-size: 13px; color: rgba(255,255,255,0.5); margin-bottom: 4px; }
+.footer-contact-value { display: block; font-size: 14px; color: rgba(255,255,255,0.9); }
+
+.footer-hours { display: flex; gap: 12px; align-items: flex-start; }
+.footer-schedule {
+    list-style: none;
+    li { font-size: 14px; color: rgba(255,255,255,0.9); margin-bottom: 6px; line-height: 1.5; }
+}
+
+.footer-bottom {
+    border-top: 1px solid rgba(255,255,255,0.1);
+    padding-top: 30px;
+    text-align: center;
+    p { font-size: 14px; color: rgba(255,255,255,0.6); }
+}
+
+@include mobile {
+    .footer-grid { grid-template-columns: 1fr; gap: 40px; }
+    .footer-desc { max-width: 100%; }
+    .footer-contact-item { flex-direction: column; }
+    .footer-hours { flex-direction: column; }
+}

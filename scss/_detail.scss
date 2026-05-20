@@ -1,0 +1,154 @@
+.detail-layout {
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 50px;
+    margin-top: 40px;
+    margin-bottom: 80px;
+    align-items: start;
+}
+
+.detail-main {
+    .detail-hero-img {
+        width: 100%;
+        height: auto;
+        border-radius: $radius;
+        box-shadow: $shadow;
+        margin-bottom: 0;
+    }
+    .badge-lg {
+        display: inline-block;
+        background: $primary-light;
+        color: $primary;
+        padding: 6px 16px;
+        border-radius: 20px;
+        font-size: 14px;
+        font-weight: 600;
+        margin-bottom: 16px;
+    }
+    .detail-title {
+        font-size: 42px;
+        font-weight: 800;
+        color: $text;
+        line-height: 1.1;
+        margin-bottom: 16px;
+    }
+    .detail-subtitle {
+        font-size: 20px;
+        color: $text-light;
+        margin-bottom: 40px;
+        font-weight: 400;
+    }
+    .detail-about {
+        h2 { font-size: 24px; font-weight: 700; margin-bottom: 20px; color: $text; }
+        p { font-size: 16px; line-height: 1.7; color: #4B5563; margin-bottom: 20px; }
+    }
+}
+
+.sidebar {
+    background: #F8F9FA;
+    padding: 32px;
+    border-radius: $radius-lg;
+    position: sticky;
+    top: 100px;
+    .sidebar-title { font-size: 22px; font-weight: 700; color: $text; margin-bottom: 28px; }
+}
+
+.sidebar-item {
+    display: flex;
+    align-items: flex-start;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.sidebar-icon {
+    width: 48px;
+    height: 48px;
+    min-width: 48px;
+    background: $primary-light;
+    border-radius: 12px;
+    @include flex-center;
+    svg { width: 24px; height: 24px; stroke: $primary; fill: none; stroke-width: 2; }
+}
+
+.sidebar-text {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    padding-top: 4px;
+    .sidebar-label { font-size: 14px; color: #6B7280; font-weight: 400; }
+    .sidebar-value { font-size: 16px; font-weight: 600; color: $text; line-height: 1.4; }
+}
+
+.sidebar-divider { height: 1px; background: #E5E7EB; margin: 28px 0; }
+
+.btn-ticket {
+    display: block;
+    width: 100%;
+    padding: 16px 24px;
+    background: $primary;
+    color: $white;
+    border: none;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: $transition;
+    text-align: center;
+    &:hover { background: $primary-dark; transform: translateY(-2px); }
+}
+
+.ticket-note { text-align: center; font-size: 13px; color: #9CA3AF; margin-top: 12px; }
+
+.back-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: $primary;
+    font-weight: 500;
+    font-size: 16px;
+    cursor: pointer;
+    background: none;
+    border: none;
+    padding: 0;
+    margin-top: 30px;
+    margin-bottom: 10px;
+    &:hover { text-decoration: underline; }
+}
+
+.other-events-section { margin-top: 80px; margin-bottom: 60px; }
+.other-title { font-size: 32px; font-weight: 700; margin-bottom: 32px; color: $text; }
+.other-grid { @include grid-cols(3, 24px); }
+
+@include tablet {
+    .detail-layout { grid-template-columns: 1fr; gap: 30px; }
+    .sidebar { position: static; order: -1; }
+    .detail-title { font-size: 32px; }
+    .other-grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@include mobile { .other-grid { grid-template-columns: 1fr; } }
+// Теги на странице события
+.detail-tags-wrapper {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 20px 0;
+}
+
+.detail-tag {
+    background: $primary-light;
+    color: $primary;
+    padding: 6px 14px;
+    border-radius: 16px;
+    font-size: 13px;
+    font-weight: 600;
+    line-height: 1.4;
+    white-space: nowrap;
+    transition: all 0.2s ease;
+
+    &:hover {
+        background: darken($primary-light, 10%);
+        transform: translateY(-2px);
+        box-shadow: 0 4px 12px rgba(91, 52, 234, 0.2);
+    }
+}

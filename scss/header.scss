@@ -1,0 +1,47 @@
+header {
+    background: $bg;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.nav { @include flex-between; height: 70px; }
+
+.logo {
+    @include flex-center;
+    gap: 10px;
+    font-size: 24px;
+    font-weight: 700;
+    color: $text;
+    .logo-icon { font-size: 32px; }
+}
+
+.menu {
+    display: flex;
+    gap: 30px;
+    a {
+        font-weight: 500;
+        color: $text-light;
+        &:hover, &.active { color: $primary; }
+    }
+}
+
+.burger { display: none; font-size: 24px; cursor: pointer; }
+
+@include tablet {
+    .menu {
+        display: none;
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right: 0;
+        background: $bg;
+        flex-direction: column;
+        padding: 20px;
+        box-shadow: $shadow;
+        gap: 15px;
+        &.active { display: flex; }
+    }
+    .burger { display: block; }
+}

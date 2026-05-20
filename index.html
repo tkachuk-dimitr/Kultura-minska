@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Культура Минска - Афиша культурных событий</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <!-- Шапка -->
+    <header>
+        <div class="container nav">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🎭</span>
+                <span class="logo-text">Культура Минска</span>
+            </a>
+            <span class="burger">☰</span>
+            <nav class="menu">
+                <a href="events.html">События</a>
+                <a href="about.html">О проекте</a>
+                <a href="contacts.html">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero секция с градиентом -->
+    <section class="hero-gradient">
+        <div class="container hero-content">
+            <h1 class="hero-title">
+                Откройте для себя<br>
+                культурное сердце Минска
+            </h1>
+            <p class="hero-subtitle">
+                Исследуйте яркий мир фестивалей, театра, музыки и искусства в столице Беларуси
+            </p>
+            <p class="hero-description">
+                От международных фестивалей в исторических местах до современных выставок в арт-пространствах — 
+                Минск предлагает богатое разнообразие культурных событий, которые объединяют традиции и современность.
+            </p>
+        </div>
+    </section>
+
+    <!-- События -->
+    <section class="events-section">
+        <div class="container">
+            <h2 class="section-title">Предстоящие события</h2>
+            <div id="events-grid" class="grid"></div>
+            <div class="text-center" style="margin-top: 40px;">
+                <a href="events.html" class="btn btn-outline">Все события</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Культурные секции -->
+    <section class="culture-section">
+        <div class="container">
+            <h2 class="section-title">Культурные события Минска</h2>
+            <p class="section-desc">
+                Минск, столица Беларуси, является процветающим культурным центром, который органично сочетает 
+                восточноевропейские традиции с современным художественным самовыражением. В городе ежегодно 
+                проходят сотни культурных событий, привлекающих как местных жителей, так и международных гостей.
+            </p>
+            
+            <div class="culture-grid">
+                <div class="culture-card">
+                    <div class="culture-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.41 0-8-3.59-8-8s3.59-8 8-8 8 3.59 8 8-3.59 8-8 8z"/>
+                            <path d="M8 10c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2zm6 0c0-1.1.9-2 2-2s2 .9 2 2-.9 2-2 2-2-.9-2-2z"/>
+                        </svg>
+                    </div>
+                    <h3>Театральные фестивали</h3>
+                    <p>Погрузитесь в мир театрального искусства на фестивалях с участием лучших трупп из Беларуси и других стран.</p>
+                </div>
+
+                <div class="culture-card">
+                    <div class="culture-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/>
+                        </svg>
+                    </div>
+                    <h3>Музыкальные события</h3>
+                    <p>От классической музыки до современных жанров — Минск предлагает разнообразную музыкальную программу на любой вкус.</p>
+                </div>
+
+                <div class="culture-card">
+                    <div class="culture-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="13.5" cy="6.5" r=".5" fill="currentColor"/>
+                            <circle cx="17.5" cy="10.5" r=".5" fill="currentColor"/>
+                            <circle cx="8.5" cy="7.5" r=".5" fill="currentColor"/>
+                            <circle cx="6.5" cy="12.5" r=".5" fill="currentColor"/>
+                            <path d="M12 2C6.5 2 2 6.5 2 12s4.5 10 10 10c.926 0 1.648-.746 1.648-1.688 0-.437-.18-.835-.437-1.125-.29-.289-.438-.652-.438-1.125a1.64 1.64 0 0 1 1.668-1.668h1.996c3.051 0 5.555-2.503 5.555-5.554C21.965 6.012 17.461 2 12 2z"/>
+                        </svg>
+                    </div>
+                    <h3>Выставки и искусство</h3>
+                    <p>Исследуйте современное и классическое искусство в музеях и галереях города, представляющих работы местных и международных художников.</p>
+                </div>
+
+                <div class="culture-card">
+                    <div class="culture-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M3 21h18M5 21V7l8-4 8 4v14M8 21v-9a4 4 0 0 1 8 0v9"/>
+                            <path d="M9 9h6M9 13h6"/>
+                        </svg>
+                    </div>
+                    <h3>Культурные площадки</h3>
+                    <p>Откройте для себя события в исторических зданиях и современных пространствах, сочетающих традиции и инновации.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Футер -->
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="footer-logo-icon">🎭</span>
+                        <span class="footer-logo-text">Культура Минска</span>
+                    </div>
+                    <p class="footer-desc">
+                        Ваш путеводитель по культурным и развлекательным площадкам Минска. 
+                        Откройте для себя лучшие события, выставки и фестивали города.
+                    </p>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="footer-title">Контактная информация</h3>
+                    <ul class="footer-contacts">
+                        <li class="footer-contact-item">
+                            <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                <circle cx="12" cy="10" r="3"></circle>
+                            </svg>
+                            <div>
+                                <span class="footer-contact-value">г. Минск, Беларусь</span>
+                            </div>
+                        </li>
+                        <li class="footer-contact-item">
+                            <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.138.466.304.924.5 1.37a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.446.196.904.362 1.37.5A2 2 0 0 1 22 16.92z"></path>
+                            </svg>
+                            <div>
+                                <span class="footer-contact-value">+375 (29) 000-00-00</span>
+                            </div>
+                        </li>
+                        <li class="footer-contact-item">
+                            <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                                <polyline points="22,6 12,13 2,6"></polyline>
+                            </svg>
+                            <div>
+                                <span class="footer-contact-value">info@minsk-culture.by</span>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-col">
+                    <h3 class="footer-title">Информационный центр</h3>
+                    <div class="footer-hours">
+                        <svg class="footer-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"></circle>
+                            <polyline points="12 6 12 12 16 14"></polyline>
+                        </svg>
+                        <ul class="footer-schedule">
+                            <li>Понедельник - Пятница: 9:00 - 18:00</li>
+                            <li>Суббота: 10:00 - 16:00</li>
+                            <li>Воскресенье: Выходной</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>© 2026 Культура Минска. Все права защищены.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

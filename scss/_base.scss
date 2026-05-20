@@ -1,0 +1,29 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: $font-main; color: $text; background: $bg; line-height: 1.6; font-size: 16px; }
+a { text-decoration: none; color: inherit; transition: $transition; }
+img { max-width: 100%; display: block; }
+ul { list-style: none; }
+
+.container { @include container; }
+.text-center { text-align: center; }
+
+.btn {
+    display: inline-block;
+    padding: 14px 32px;
+    background: $primary;
+    color: $white;
+    border-radius: $radius-sm;
+    font-weight: 600;
+    font-size: 15px;
+    border: none;
+    cursor: pointer;
+    transition: $transition;
+    &:hover { background: $primary-dark; transform: translateY(-2px); box-shadow: $shadow; }
+}
+
+.btn-outline {
+    background: transparent;
+    border: 2px solid $primary;
+    color: $primary;
+    &:hover { background: $primary; color: $white; }
+}
